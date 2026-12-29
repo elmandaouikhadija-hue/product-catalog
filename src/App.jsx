@@ -1,24 +1,34 @@
 
-import Header from './components/Header';
-import ProductCard from './components/ProductCard';
+import Header from "./components/Header";
+import ProductList from "./components/ProductList";
 
 function App() {
-
-  const product = {
-    title: 'Laptop HP',
-    description: 'Ordinateur portable HP',
-    price: 4500,
-    image: 'https://placehold.co/300x200?text=Laptop+HP'
-  };
+  const products = [
+    {
+      image: "https://placehold.co/200",
+      title: "Laptop HP",
+      description: "Ordinateur portable HP",
+      price: 5000
+    },
+    {
+      image: "https://placehold.co/200",
+      title: "Samsung Galaxy",
+      description: "Smartphone Samsung",
+      price: 3000
+    },
+    {
+      image: "https://placehold.co/200",
+      title: "Casque Bluetooth",
+      description: "Casque sans fil",
+      price: 400
+    }
+  ];
 
   return (
-    <div>
+    <>
       <Header />
-
-      <div style={{ padding: '30px' }}>
-        <ProductCard product={product} />
-      </div>
-    </div>
+      <ProductList products={products} />
+    </>
   );
 }
 
